@@ -12,7 +12,7 @@
         "psr/event-dispatcher": "1.0.0",
         "spatie/guzzle-rate-limiter-middleware": "2.2.0",
         "symfony/cache": "8.1.8",
-        "symfony/http-client": "8.1.8",
+        "symfony/http-client": "8.2.0",
         "symfony/rate-limiter": "8.1.6"
     },
     "require-dev": {
