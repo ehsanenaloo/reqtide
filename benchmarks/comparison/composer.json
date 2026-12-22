@@ -7,7 +7,7 @@
         "php": ">=8.4.1",
         "ackintosh/ganesha": "4.0.0",
         "caseyamcl/guzzle_retry_middleware": "3.0.0",
-        "guzzlehttp/guzzle": "8.2.0",
+        "guzzlehttp/guzzle": "8.8.1",
         "matheus85/duat": "0.2.0",
         "psr/event-dispatcher": "1.0.0",
         "spatie/guzzle-rate-limiter-middleware": "2.2.0",
